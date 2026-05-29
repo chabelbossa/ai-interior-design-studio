@@ -16,7 +16,7 @@
 
   </div>
 
-  <h3 align="center">Roomify | AI-powered Architectural Visualization App</h3>
+  <h3 align="center">AI Interior Design Studio | AI Architectural Visualization App</h3>
 
    <div align="center">
      Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/watch?v=XUkNR-JfHwo" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
@@ -42,7 +42,25 @@ If you prefer visual learning, this is the perfect resource for you. Follow our 
 
 ## <a name="introduction">✨ Introduction</a>
 
-AI-powered architectural visualization SaaS built with React, TypeScript, and Puter. Use AI models from Claude to Gemini to transform 2D floor plans into photorealistic 3D renders with permanent hosting and persistent metadata. This project features 2D-to-3D photorealistic rendering, serverless workers, high-performance KV storage, and a global community feed.
+AI Interior Design Studio is an AI-powered architectural visualization SaaS prepared for portfolio presentation. It keeps the original React, TypeScript, and Puter workflow, while applying a professional portfolio identity and a violet/teal/orange palette for local demos and portfolio reuse.
+
+## Portfolio Snapshot
+
+![AI Interior Design Studio home](docs/screenshots/ai-interior-design-studio.png)
+
+AI Interior Design Studio is a portfolio-ready visualization product for transforming interior and architectural concepts into polished AI-assisted design previews.
+
+**Resume highlights**
+
+- Personalized a React Router and TypeScript product experience with professional naming, colors, and landing-page positioning.
+- Preserved the Puter-powered AI/media workflow, project gallery, upload flow, and public/private design controls.
+- Verified the local reproduction with dependency installation, a successful production build, and a fresh branded screenshot.
+
+**Local verification**
+
+- `npm install`
+- `npm run build`
+- Screenshot: `docs/screenshots/ai-interior-design-studio.png`
 
 If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
 

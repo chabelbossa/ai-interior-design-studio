@@ -9,8 +9,8 @@ import {createProject, getProjects} from "../../lib/puter.action";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "AI Interior Design Studio" },
+    { name: "description", content: "AI architectural visualization workspace personalized for portfolio presentation." },
   ];
 }
 
@@ -76,13 +76,13 @@ export default function Home() {
                       <div className="pulse"></div>
                   </div>
 
-                  <p>Introducing Roomify 2.0</p>
+                  <p>Introducing AI Interior Design Studio</p>
               </div>
 
-              <h1>Build beautiful spaces at the speed of thought with Roomify</h1>
+              <h1>Build beautiful spaces at the speed of thought with AI Interior Design Studio</h1>
 
               <p className="subtitle">
-                  Roomify is an AI-first design environment that helps you visualize, render, and ship architectural projects faster  than ever.
+                  AI Interior Design Studio is an AI-first design environment personalized for portfolio presentation, helping you visualize, render, and ship architectural projects faster than ever.
               </p>
 
               <div className="actions">
@@ -141,7 +141,7 @@ export default function Home() {
                                       <div className="meta">
                                           <Clock size={12} />
                                           <span>{new Date(timestamp).toLocaleDateString()}</span>
-                                          <span>By JS Mastery</span>
+                                          <span>Portfolio project</span>
                                       </div>
                                   </div>
                                   <div className="arrow">
